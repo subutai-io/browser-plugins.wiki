@@ -3,6 +3,7 @@ Install Node.js and NPM
 Add Node.js PPA
 
 ` sudo apt-get install python-software-properties`
+
  `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
 Install Node.js
