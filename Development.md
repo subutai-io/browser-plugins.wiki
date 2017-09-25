@@ -9,13 +9,15 @@ Add Node.js PPA
 Install Node.js
 
 ` sudo apt-get install nodejs`
+
  `sudo apt-get install nodejs-legacy`
+
  `sudo apt-get install npm`
 
 Make sure you have successfully installed node.js and npm on your system
 
-` node --version`
- `npm --version`
+`node --version`
+`npm --version`
 
 Install Grunt using NPM
 
@@ -24,6 +26,7 @@ Install Grunt using NPM
 After successful installation make sure grunt has been installed successful and check version.
 
 ` grunt --version`
+
 Install Bower using NPM
 
 ` sudo npm install -g bower`
