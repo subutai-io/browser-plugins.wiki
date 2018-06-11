@@ -3,7 +3,7 @@ Now Subutai e2e plugin isn't published yet, that is why we need install it manua
 2. Unzip this archive.
 3. Set up Edge browser for external extension installation: <br>
  3.1 You need to navigate this URL: ```about:flag``` <br>
- ![http://jmp.sh/rfzlbOq](http://jmp.sh/rfzlbOq)
+ ![screenshot_1](http://jmp.sh/rfzlbOq)
  3.2 Under Developer settings, select the ```Enable extension developer features``` check box.<br>
 4. Press "3 dots" in the right corner of browser's page in the drop down list choose Extension tab.
 5. On Extension tab press ```Load extension``` button.
